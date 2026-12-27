@@ -1,0 +1,19 @@
+{
+  "name": "@barros/worldforge",
+  "version": "0.2.1-rc.1",
+  "type": "module",
+  "private": true,
+  "exports": "./src/index.js",
+  "files": [
+    "src",
+    "NOTICE.md",
+    "LINEAGE.json",
+    "CONTRACT.md"
+  ],
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  }
+}

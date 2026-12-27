@@ -1,0 +1,4 @@
+ShieldCN • generated SVG badges
+api.svg  https://shieldcn.dev/badge/Read-Contract-0f766e.svg?logo=lucide:book-open&variant=default&mode=light
+proof.svg  https://shieldcn.dev/badge/Inspect-Evidence-334155.svg?logo=lucide:check&variant=default&mode=light
+history.svg  https://shieldcn.dev/badge/See-Changes-4338ca.svg?logo=lucide:history&variant=default&mode=light
